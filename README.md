@@ -5,6 +5,8 @@ A private-by-design, browser-only optimizer for assigning unique heroes to playe
 ## Features
 
 - Reads the supplied CSV files locally in the browser; no CSV data is uploaded.
+- Uses each player's own hero rank, so the same hero may be worth different scores for different players.
+- Uses the optional master rank only as a fallback when a player's rank cell is blank.
 - Configurable number of heroes per player.
 - Enforces global hero uniqueness.
 - Enumerates distinct optimal solutions up to a configurable safety limit.
@@ -18,4 +20,3 @@ A private-by-design, browser-only optimizer for assigning unique heroes to playe
 ## Use
 
 Open `index.html`, drop in `Heroes.csv`, optionally add the master rank CSV, choose the quota and solution limit, then click **Find optimal solutions**.
-
